@@ -1,0 +1,42 @@
+[
+  {
+    "src": "images/gallery/campus.jpg",
+    "caption": "Our campus at Knowledge Park, Ambari"
+  },
+  {
+    "src": "images/gallery/building.jpg",
+    "caption": "The school building"
+  },
+  {
+    "src": "images/gallery/smart-classroom.jpg",
+    "caption": "Smart classroom"
+  },
+  {
+    "src": "images/gallery/library.jpg",
+    "caption": "Library and resource centre"
+  },
+  {
+    "src": "images/gallery/computer-lab.jpg",
+    "caption": "Computer and AI lab"
+  },
+  {
+    "src": "images/gallery/science-lab.jpg",
+    "caption": "Science lab"
+  },
+  {
+    "src": "images/gallery/maths-lab.jpg",
+    "caption": "Maths lab"
+  },
+  {
+    "src": "images/gallery/auditorium.jpg",
+    "caption": "Grand auditorium"
+  },
+  {
+    "src": "images/gallery/music-dance.jpg",
+    "caption": "Music and dance"
+  },
+  {
+    "src": "images/gallery/art-craft.jpg",
+    "caption": "Art and craft"
+  }
+]

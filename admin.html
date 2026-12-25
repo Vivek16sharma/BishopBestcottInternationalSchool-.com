@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Add gallery photos | Bishop Bestcott International School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="brand" href="index.html" aria-label="Back to the school website">
+      <img src="images/logo.png" alt="Bishop Bestcott International School logo">
+      <span class="brand-text">
+        <strong>Bishop Bestcott</strong>
+        <span>Staff photo upload</span>
+      </span>
+    </a>
+    <a class="btn btn-ghost" href="index.html#gallery">View gallery</a>
+  </div>
+</header>
+
+<main class="admin-wrap">
+  <h1>Add photos to the gallery</h1>
+  <p>Choose photos from your phone or computer and press upload. They appear in the website gallery after about 1 to 2 minutes. Only school staff with the access key can upload.</p>
+
+  <section class="admin-card" aria-labelledby="setupHead">
+    <h2 id="setupHead">First time only: get your access key</h2>
+    <ol>
+      <li>Log in to GitHub, open <strong>Settings</strong> (your profile picture, top right), then <strong>Developer settings</strong>.</li>
+      <li>Choose <strong>Personal access tokens</strong>, then <strong>Fine-grained tokens</strong>, then <strong>Generate new token</strong>.</li>
+      <li>Under <em>Repository access</em> choose <strong>Only select repositories</strong> and pick the website repository.</li>
+      <li>Under <em>Permissions</em>, set <strong>Contents</strong> to <strong>Read and write</strong>.</li>
+      <li>Create the token and copy it. Paste it below. Keep it private, like a password.</li>
+    </ol>
+  </section>
+
+  <section class="admin-card" aria-labelledby="upHead">
+    <h2 id="upHead">Upload photos</h2>
+    <form id="upForm" novalidate>
+      <div class="field">
+        <label for="token">Access key (token)</label>
+        <input type="password" id="token" autocomplete="off" placeholder="github_pat_...">
+      </div>
+      <div class="field">
+        <label for="repo">Website repository (username/name)</label>
+        <input type="text" id="repo" autocomplete="off" placeholder="your-username/bishop-bestcott-website">
+        <span class="small">Filled automatically on the live site. Change it only if it is wrong.</span>
+      </div>
+      <label class="check-row"><input type="checkbox" id="remember"> Remember the key on this device</label>
+
+      <div class="field">
+        <label for="files">Photos</label>
+        <input type="file" id="files" accept="image/*" multiple>
+      </div>
+      <div class="preview-list" id="previews"></div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary" id="uploadBtn">Upload photos</button>
+      </div>
+      <p class="admin-status" id="status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="admin-card" aria-labelledby="listHead">
+    <h2 id="listHead">Photos in the gallery</h2>
+    <p class="small">Press Remove to take a photo off the website.</p>
+    <button type="button" class="btn btn-ghost" id="loadList">Show current photos</button>
+    <div class="preview-list" id="current"></div>
+  </section>
+</main>
+
+<script src="admin.js"></script>
+</body>
+</html>
